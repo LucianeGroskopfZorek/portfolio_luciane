@@ -75,3 +75,6 @@ footer {
   color: #ffffff;
   font-size: 0.9rem;
 }
+section p + p {
+  margin-top: 12px;
+}
